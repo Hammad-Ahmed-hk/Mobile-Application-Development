@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Placeholder illustration for the event card.
+    To use a real photo, add campus_event.jpg to this folder and delete this file;
+    CampusEventCard refers to it as R.drawable.campus_event, so no code change is needed.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="#FF3D5AFE"
+        android:pathData="M0,0h96v96h-96z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,28h56v34h-56z" />
+    <path
+        android:fillColor="#FF8C9EFF"
+        android:pathData="M26,34h44v22h-44z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,66h72v6h-72z" />
+</vector>
