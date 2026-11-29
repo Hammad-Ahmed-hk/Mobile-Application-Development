@@ -29,4 +29,4 @@ Run the unit tests with `./gradlew test` (or `gradlew.bat test` on Windows).
 
 ## Report
 
-[2023-SE-01_Lab_Task_03_Student_Registration.docx](2023-SE-01_Lab_Task_03_Student_Registration.docx)
+[2023-SE-01_Lab_Task_03_Mobile_Application_Development.docx](2023-SE-01_Lab_Task_03_Mobile_Application_Development.docx)
