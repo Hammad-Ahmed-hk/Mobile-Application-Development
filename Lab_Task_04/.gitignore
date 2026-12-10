@@ -1,0 +1,24 @@
+
+# Gradle generated files
+.gradle/
+**/build/
+
+# Local Android SDK configuration
+local.properties
+
+# Android Studio files
+.idea/
+*.iml
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated APK and AAB files
+*.apk
+*.aab
+
+# Windows files
+Thumbs.db
+Desktop.ini

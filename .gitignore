@@ -1,13 +1,32 @@
-# Android Studio / Gradle
+﻿# Gradle generated files
 .gradle/
-build/
-local.properties
-*.iml
+**/build/
+
+# Android Studio settings
 .idea/
+*.iml
+
+# Local computer configuration
+local.properties
+
+# Kotlin generated files
+.kotlin/
+
+# Native build files
 .externalNativeBuild/
 .cxx/
-captures/
 
-# OS
+# Generated Android packages
+*.apk
+*.aab
+
+# Captures
+**/captures/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Signing keys
+*.jks
+*.keystore
