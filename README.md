@@ -9,6 +9,7 @@ Lab tasks and projects for the Mobile Application Development course (B.Sc. Soft
 | [Lab 01](Lab_01) | Android Studio setup and first app | Report: installing Android Studio, creating the emulator, running `MyFirstApp` (the project itself continues in Lab 02) |
 | [Lab 02](Lab_02) | Project structure and Campus Event Card | Complete app and report: project inspection, string resources, reusable composables, previews |
 | [Lab 03](Lab_03) | Student Registration form | Complete Android app, unit tests and report: Compose form controls, validation, state handling |
+| [Lab 04](Lab_Task_04) | Book Catalogue | Complete Android app, unit tests and report: collections, lazy lists, search, filter and sort |
 
 ## Run an app
 

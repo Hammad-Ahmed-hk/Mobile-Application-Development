@@ -40,16 +40,25 @@ The Book Catalogue application is developed using Kotlin and Jetpack Compose. It
 
 ## Screenshots
 
-Place your screenshots inside a folder named `screenshots`.
-
 ### 1. Full Book Catalogue
-![Full Catalogue](screenshots/01_full_catalogue.png)
+<img src="screenshots/01_full_catalogue.png" alt="Full catalogue" width="300">
 
 ### 2. Filtered Book Catalogue
-![Filtered Catalogue](screenshots/02_filtered_catalogue.png)
+<img src="screenshots/02_filtered_catalogue.png" alt="Catalogue filtered to Databases" width="300">
 
 ### 3. Empty Search Results
-![Empty State](screenshots/03_empty_state.png)
+<img src="screenshots/03_empty_state.png" alt="Empty state" width="300">
+
+## Project Structure
+
+```
+app/src/main/java/com/example/studentregistration/
+├── BookCatalogue.kt         # Book model, sample data, search/filter/sort logic
+├── BookCatalogueScreen.kt   # Compose UI and screen state
+├── MainActivity.kt          # Entry point
+└── ui/theme/                # Material 3 theme
+app/src/test/.../BookCatalogueTest.kt   # Unit tests for search, filter and sort
+```
 
 ## Dry-Run Test Results
 
@@ -81,9 +90,11 @@ The project was built successfully using Android Studio. The application launche
 ## How to Run
 
 1. Download or clone this repository.
-2. Open the project in Android Studio.
+2. Open the `Lab_Task_04` folder in Android Studio.
 3. Allow Gradle synchronization to finish.
 4. Run the application on an emulator or Android device.
+
+Run the unit tests with `./gradlew test` (or `gradlew.bat test` on Windows).
 
 ## Conclusion
 
